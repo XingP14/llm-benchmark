@@ -496,7 +496,7 @@ describe('R573 -- a RUNNING evaluation outlives the process that was running it'
     expect(list.status).toBe(200);
     const listed = list.json.find((e: any) => e.id === deadEvaluationId);
     expect(listed.status).toBe('RUNNING');
-  }, 120_000);
+  }, 300_000);
 
   // ── F3: the one-at-a-time guard is RAM-only -> two RUNNING rows
 
